@@ -6,6 +6,6 @@ RUN gradle bootJar --no-daemon
 
 FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
-COPY --from=build /app/build/libs/*.jar platzi_play_jar
+COPY --from=build /app/build/libs/*.jar platzi-play-1.0.0.jar
 EXPOSE 8080
 ENTRYPOINT ["java", "-Dspring.profiles.active=prod", "-jar", "platzi-play-1.0.0.jar"]
