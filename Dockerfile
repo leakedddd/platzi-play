@@ -1,6 +1,6 @@
 # Etapa 1: Build con Gradle y JDK 21
 FROM gradle:9.4.1-jdk21 AS build
-COPY --chown=gradle . /app
+COPY --chown=gradle:gradle . /app
 WORKDIR /app
 RUN gradle bootJar --no-daemon
 
